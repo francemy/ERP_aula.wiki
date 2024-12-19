@@ -130,5 +130,3 @@ Produto produto = new Produto.Builder()
 1. **Legibilidade:** O código para criar o objeto é mais claro e fácil de entender.
 2. **Flexibilidade:** Permite criar objetos parcialmente configurados.
 3. **Imutabilidade:** Facilita a construção de objetos imutáveis (em combinação com `final`).
-
-Se precisar de mais exemplos ou quiser implementar no seu projeto, é só avisar! 😊
